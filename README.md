@@ -1,5 +1,8 @@
 # 👋 안녕하세요, 김경식입니다
 
+[![Threads](https://img.shields.io/badge/Threads-@sigi__kim81-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.com/@sigi_kim81)
+[![Instagram](https://img.shields.io/badge/Instagram-sigi__kim81-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/sigi_kim81/)
+
 ## 💼 백엔드/서버개발 전문가 · SW특급기술자
 
 **20년**간 **Java**와 **전자정부프레임워크**를 활용한 백엔드/서버개발 전문가로 활동하고 있습니다.
@@ -136,6 +139,8 @@
 ## 📫 연락처
 
 - 📧 Email: xhdndi81@gmail.com
+- 🧵 Threads: [@sigi_kim81](https://www.threads.com/@sigi_kim81)
+- 📷 Instagram: [@sigi_kim81](https://www.instagram.com/sigi_kim81/)
 
 ---
 
@@ -154,6 +159,6 @@
 **"안정적이고 확장 가능한 시스템을 구축하는 것이 제 목표입니다."**
 
 Made with ❤️ by 김경식  
-_Last updated: 2026-11-26_
+_Last updated: 2026-12-03_
 
 </div>
