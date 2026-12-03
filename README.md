@@ -66,6 +66,8 @@
 ### 📑 나라장터 입찰공고 자동 수집·알림 (g2b-scraper)
 > 나라장터 입찰공고·사전규격을 자동으로 모아, 등록한 검색어에 맞는 공고만 메일로 알려주는 웹 서비스 _(소스 비공개)_
 
+[![서비스 바로가기](https://img.shields.io/badge/서비스_바로가기-g2b--scraper.kro.kr-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://g2b-scraper.kro.kr/)
+
 - 사용자별 스케줄로 **나라장터 웹(Selenium)** 또는 **공공데이터포털 API** 방식 중 골라 공고 수집, 중복 수집 방지
 - 공고명과 사용자 검색어를 자동 매칭 → **HTML 메일**로 신규 공고만 발송 (이미 보낸 공고는 재발송 안 함)
 - 웹 관리 화면: 대시보드·검색어·스케줄·공고 목록·회원 관리, 실시간 수집 진행 표시, **PWA** 지원
