@@ -49,33 +49,6 @@
 
 ---
 
-## 🚀 개인 프로젝트
-
-### 🛒 장보기 가격장부 — 토스 미니앱 (2026.12 출시)
-> 마트에서 "이 가격, 싼 걸까?"를 바로 확인하는 가격 비교·기록 앱
-
-[![토스에서 열기](https://img.shields.io/badge/토스에서_열기-장보기_가격장부-0064FF?style=flat-square&logo=toss&logoColor=white)](https://minion.toss.im/vZSZ3nmC)
-
-- 상품을 검색하면 **한국소비자원 참가격 공공데이터** 시세(업태별 최저~최고·중간값)와 비교해 **싸요 / 보통 / 비싸요**로 알려줌
-- 1+1·2+1 행사와 용량 차이를 **단위 가격**으로 바꿔 비교
-- 싸게 산 만큼 **'아낀 돈'** 으로 모아 월별 합계 표시 · 로그인·개인정보 수집 없이 기기에만 저장
-- 시세 자동 갱신: **GitHub Actions**(주 2회 수집·점검) → **Cloudflare Pages** 공개 → 앱이 새 조사분을 받아 반영
-- 기획·디자인·개발·출시·운영 1인 진행
-- **Stack**: React · TypeScript · Vite · TDS(Toss Design System) · Apps in Toss WebView SDK · Vitest
-
-### 📑 나라장터 입찰공고 자동 수집·알림 (g2b-scraper)
-> 나라장터 입찰공고·사전규격을 자동으로 모아, 등록한 검색어에 맞는 공고만 메일로 알려주는 웹 서비스 _(소스 비공개)_
-
-[![서비스 바로가기](https://img.shields.io/badge/서비스_바로가기-g2b--scraper.kro.kr-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://g2b-scraper.kro.kr/)
-
-- 사용자별 스케줄로 **나라장터 웹(Selenium)** 또는 **공공데이터포털 API** 방식 중 골라 공고 수집, 중복 수집 방지
-- 공고명과 사용자 검색어를 자동 매칭 → **HTML 메일**로 신규 공고만 발송 (이미 보낸 공고는 재발송 안 함)
-- 웹 관리 화면: 대시보드·검색어·스케줄·공고 목록·회원 관리, 실시간 수집 진행 표시, **PWA** 지원
-- 회원 레벨(BASIC / PREMIUM / ENTERPRISE)별 검색어·스케줄 제한, Spring Security 역할 기반 접근 제어
-- **Stack**: Java 17 · Spring Boot 3 · Spring Data JPA · Spring Security · MariaDB · Thymeleaf · Selenium · Jsoup
-
----
-
 ## 📊 주요 프로젝트 경험
 
 ### 최근 완료 프로젝트 (2025-2026)
@@ -123,6 +96,33 @@
 - **경북SW융합클러스터2.0 공통활용 SW융합 플랫폼 구축** - Node.js / MariaDB (PM, 개발)
 - **포스코 광양 후판 스마트팩토리 포털 개발** - Java / GlueFramework / PostgreSQL (개발)
 - **스마트공장 구축지원 사업** - Java / 전자정부프레임워크 / MySQL (PM, 개발)
+
+---
+
+## 🚀 개인 프로젝트
+
+### 🛒 장보기 가격장부 — 토스 미니앱 (2026.12 출시)
+> 마트에서 "이 가격, 싼 걸까?"를 바로 확인하는 가격 비교·기록 앱
+
+[![토스에서 열기](https://img.shields.io/badge/토스에서_열기-장보기_가격장부-0064FF?style=flat-square&logo=toss&logoColor=white)](https://minion.toss.im/vZSZ3nmC)
+
+- 상품을 검색하면 **한국소비자원 참가격 공공데이터** 시세(업태별 최저~최고·중간값)와 비교해 **싸요 / 보통 / 비싸요**로 알려줌
+- 1+1·2+1 행사와 용량 차이를 **단위 가격**으로 바꿔 비교
+- 싸게 산 만큼 **'아낀 돈'** 으로 모아 월별 합계 표시 · 로그인·개인정보 수집 없이 기기에만 저장
+- 시세 자동 갱신: **GitHub Actions**(주 2회 수집·점검) → **Cloudflare Pages** 공개 → 앱이 새 조사분을 받아 반영
+- 기획·디자인·개발·출시·운영 1인 진행
+- **Stack**: React · TypeScript · Vite · TDS(Toss Design System) · Apps in Toss WebView SDK · Vitest
+
+### 📑 나라장터 입찰공고 자동 수집·알림 (g2b-scraper)
+> 나라장터 입찰공고·사전규격을 자동으로 모아, 등록한 검색어에 맞는 공고만 메일로 알려주는 웹 서비스 _(소스 비공개)_
+
+[![서비스 바로가기](https://img.shields.io/badge/서비스_바로가기-g2b--scraper.kro.kr-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white)](https://g2b-scraper.kro.kr/)
+
+- 사용자별 스케줄로 **나라장터 웹(Selenium)** 또는 **공공데이터포털 API** 방식 중 골라 공고 수집, 중복 수집 방지
+- 공고명과 사용자 검색어를 자동 매칭 → **HTML 메일**로 신규 공고만 발송 (이미 보낸 공고는 재발송 안 함)
+- 웹 관리 화면: 대시보드·검색어·스케줄·공고 목록·회원 관리, 실시간 수집 진행 표시, **PWA** 지원
+- 회원 레벨(BASIC / PREMIUM / ENTERPRISE)별 검색어·스케줄 제한, Spring Security 역할 기반 접근 제어
+- **Stack**: Java 17 · Spring Boot 3 · Spring Data JPA · Spring Security · MariaDB · Thymeleaf · Selenium · Jsoup
 
 ---
 
