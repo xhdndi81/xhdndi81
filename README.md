@@ -49,6 +49,22 @@
 
 ---
 
+## 🚀 개인 프로젝트
+
+### 🛒 장보기 가격장부 — 토스 미니앱 (2026.12 출시)
+> 마트에서 "이 가격, 싼 걸까?"를 바로 확인하는 가격 비교·기록 앱
+
+[![토스에서 열기](https://img.shields.io/badge/토스에서_열기-장보기_가격장부-0064FF?style=flat-square&logo=toss&logoColor=white)](https://minion.toss.im/vZSZ3nmC)
+
+- 상품을 검색하면 **한국소비자원 참가격 공공데이터** 시세(업태별 최저~최고·중간값)와 비교해 **싸요 / 보통 / 비싸요**로 알려줌
+- 1+1·2+1 행사와 용량 차이를 **단위 가격**으로 바꿔 비교
+- 싸게 산 만큼 **'아낀 돈'** 으로 모아 월별 합계 표시 · 로그인·개인정보 수집 없이 기기에만 저장
+- 시세 자동 갱신: **GitHub Actions**(주 2회 수집·점검) → **Cloudflare Pages** 공개 → 앱이 새 조사분을 받아 반영
+- 기획·디자인·개발·출시·운영 1인 진행
+- **Stack**: React · TypeScript · Vite · TDS(Toss Design System) · Apps in Toss WebView SDK · Vitest
+
+---
+
 ## 📊 주요 프로젝트 경험
 
 ### 최근 완료 프로젝트 (2025-2026)
